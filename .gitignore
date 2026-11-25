@@ -5,14 +5,16 @@
 # *.[oa]
 # *~
 
-i3/i3blocks-contrib
-i3/i3blocks-contrib/*
-nvim/plugged
-nvim/plugged/*
+beets/library.db
+beets/state.pickle
+fish/user_variables.fish
+fish/fish_variables
+nvim/.netrwhist
 nvim/autoload
 nvim/autoload/*
-nvim/.netrwhist
-zsh/.zcomp*
+nvim/lua/plugins
+nvim/plugged/*
 zsh/.p10k.zsh
+zsh/.zcomp*
 zsh/custom/plugins
 zsh/custom/work.zsh-theme

@@ -1,8 +1,8 @@
 library: ~/.config/beets/library.db
 directory: /sb1/library/music
 move: yes
-#copy: yes
-plugins: musicbrainz inline convert web edit fromfilename fetchart hook # lastgenre
+#copy: no
+plugins: convert edit fetchart fromfilename hook inline web lastgenre musicbrainz
 item_fields:
   path_artist: |
     if albumartist and not albumartist.lower().startswith("various"):

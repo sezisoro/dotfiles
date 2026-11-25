@@ -5,17 +5,16 @@ return {
 		opts = {
 			ensure_installed = {
 				'biome',
-				'black',
-				'flake8',
 				'google-java-format',
 				'isort',
 				'luacheck',
-				'mypy',
 				'pydocstyle',
+				'ruff', -- 'black', 'flake8'
+				'pyproject-fmt',
+				-- 'mypy',
 				'stylua',
 				'typos',
-				'rumdl',
-				--'vale',
+				'rumdl', --'vale',
 			},
 		},
 	},
@@ -69,8 +68,9 @@ return {
 				java = { 'google-java-format' },
 				lua = { 'stylua' },
 				markdown = { 'rumdl' },
-				python = { 'black', 'isort' },
+				python = { 'ruff_fix', 'ruff_format', 'ruff_organize_imports' }, --{ 'black', 'isort' },
 				sh = { 'shfmt' },
+				toml = { 'pyproject-fmt' },
 				-- Web collection
 				css = { 'biome-check' },
 				html = { 'biome-check' },
@@ -102,7 +102,7 @@ return {
 				fish = { 'fish' },
 				java = { 'checkstyle' },
 				lua = { 'luacheck' },
-				python = { 'flake8', 'mypy', 'pydocstyle' },
+				python = { 'ruff', 'pydocstyle' }, --{ 'flake8', 'mypy', 'pydocstyle' },
 				-- Web collection
 				--css = { 'biome-lint' },
 				--html = { 'biome-lint' },

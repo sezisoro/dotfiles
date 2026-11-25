@@ -25,7 +25,7 @@ set visible-stats On
 set horizontal-scroll-mode Off
 
 # Enable 8bit input
-set meta-flag On 
+set meta-flag On
 set input-meta On
 
 # Turns off 8th bit stripping
@@ -37,26 +37,28 @@ set output-meta On
 # none, visible or audible
 set bell-style visible
 
-# All of the following map the escape sequence of the 
-# value contained inside the 1st argument to the 
+# All of the following map the escape sequence of the
+# value contained inside the 1st argument to the
 # readline specific functions
 
-"\eOd": backward-word
-"\eOc": forward-word
-
-# for linux console
 "\e[1~": beginning-of-line
 "\e[4~": end-of-line
 "\e[5~": beginning-of-history
 "\e[6~": end-of-history
+"\e[7~": beginning-of-line
 "\e[3~": delete-char
 "\e[2~": quoted-insert
+"\e[5C": forward-word
+"\e[5D": backward-word
+"\e\e[C": forward-word
+"\e\e[D": backward-word
+"\e[1;5C": forward-word
+"\e[1;5D": backward-word
 
-# for xterm
+# TODO: reevaluate usefulness
+"\eOd": backward-word
+"\eOc": forward-word
 "\eOH": beginning-of-line
 "\eOF": end-of-line
-
 "\C-p":history-search-backward
 "\C-n":history-search-forward
-
-# End /etc/inputrc

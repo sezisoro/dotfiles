@@ -5,9 +5,10 @@ return {
 		opts = {
 			ensure_installed = {
 				'biome',
-				'pyright',
+				'ruff', --'pyright',
 				'rumdl',
 				'stylua',
+				'ty',
 			},
 		},
 	},
@@ -22,10 +23,15 @@ return {
 		opts_extend = { 'servers.*.keys' },
 		opts = {
 			servers = {
-				biome = { enabled = true },
-				pyright = { enabled = true },
-				rumdl = { enabled = true },
+				-- Lua
 				stylua = { enabled = true },
+				-- Markdown
+				rumdl = { enabled = true },
+				-- Python
+				ruff = { enabled = true },
+				ty = { enabled = true },
+				-- Web general
+				biome = { enabled = true },
 				-- Begone
 				lua_ls = { enabled = false, mason = false },
 			},
