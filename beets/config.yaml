@@ -44,7 +44,7 @@ import:
 convert:
   auto: no
   delete_originals: false
-  dest: /seere-block-1/music/tmp
+  dest: /sb1/library/.recycle
   never_convert_lossy_files: yes
   format: flac-default
   formats:

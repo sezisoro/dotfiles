@@ -6,6 +6,8 @@ end
 
 # Format man pages
 set -x MANROFFOPT -c
+# TODO: fallback autodetect
+#set -x MANPAGER "less -R --use-color -Dd+r -Du+b"
 set -x MANPAGER "sh -c 'col -bx | bat -l man -p'"
 
 # Set settings for https://github.com/franciscolourenco/done
@@ -79,10 +81,15 @@ if status is-interactive
 
         bind ctrl-left backward-bigword
         bind ctrl-right forward-bigword
+        # TODO: fix, allegedly DNE but [backward-]kill-path-component works fine.
+        #bind ctrl-left backward-path-component
+        #bind ctrl-right forward-path-component
         bind alt-left prevd-or-backward-word
         bind alt-right nextd-or-forward-word
-        bind ctrl-backspace backward-kill-bigword
-        bind ctrl-delete kill-bigword
+        #bind ctrl-backspace backward-kill-bigword
+        #bind ctrl-delete kill-bigword
+        bind ctrl-backspace backward-kill-path-component
+        bind ctrl-delete kill-path-component
         bind alt-backspace backward-kill-word
         bind alt-delete kill-word
         bind ctrl-alt-backspace backward-kill-line

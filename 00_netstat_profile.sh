@@ -8,11 +8,11 @@ WARN=$'[1;91m'
 
 function print_net_details {
 	if [[ -n $1 ]]; then
-		local NAMESPACE_CMD="ip netns exec $1";
-		echo -e "	${BASE} Namespace ${BOLD}$1${RESET}:";
+		local NAMESPACE_CMD="ip netns exec $1"
+		echo -e "	${BASE} Namespace ${BOLD}$1${RESET}:"
 	else
-		local NAMESPACE_CMD="";
-		echo -e "	${BASE} Default Namespace${RESET}:";
+		local NAMESPACE_CMD=""
+		echo -e "	${BASE} Default Namespace${RESET}:"
 	fi
 
 	local EXTERNAL_IP=""
@@ -37,7 +37,7 @@ function print_net_details {
 
 	echo -e "    💡  ${RESET}${BASE} WAN IP: ${HIGHLIGHT}${EXTERNAL_IP}${RESET}"
 	VPN_STATUS=$(
-		${NAMESPACE_CMD} whois ${EXTERNAL_IP} | grep -iE '^netname|^orgname|^country' | sed -E -e "s/US/${WARN}US${BASE}/" -e 's/^/		/'
+		${NAMESPACE_CMD} whois ${EXTERNAL_IP} | grep -iE '^netname|^orgname|^country' | sed -E -e "s/\b([[:alpha]]{2})\b/${BOLD}\1${BASE}/" -e 's/^/		/'
 	)
 	echo -e "    🌐  ${RESET}${BASE} Network Info:\n\n$VPN_STATUS${RESET}"
 }

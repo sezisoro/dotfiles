@@ -2,7 +2,24 @@
 # Work in progress. Installer script for dotfiles.
 # Author:	sez
 
-TARGETS=('fish', 'nvim', 'zellij')
+TARGETS=(
+	'fish',
+	'nvim',
+	'zellij',
+)
+
+INSTALLS=(
+	'eza',
+	'bat',
+	'col',
+	#'fastfetch'
+)
+
+# TODO: get these 3P packages
+INSTALLS_3P=(
+	'zellij: https://github.com/zellij-org/zellij/releases/latest/',
+	'bottom: https://github.com/ClementTsang/bottom/releases/latest',
+)
 
 if [[ -z $XDG_CONFIG_HOME ]]; then
 	XDG_CONFIG_HOME="$HOME/.config"
@@ -33,4 +50,13 @@ ln -s $(realpath inputrc) $HOME/.inputrc
 
 for target in ${TARGETS[@]}; do
 	link-folder "${target}"
+done
+
+for prog in ${INSTALLS[@]}; do
+	sudo apt install "$prog"
+done
+
+echo "Consider installing the following external apps manually:"
+for prog in ${INSTALLS_3P[@]}; do
+	echo "	$prog"
 done
