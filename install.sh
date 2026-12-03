@@ -12,7 +12,7 @@ INSTALLS=(
 	'eza',
 	'bat',
 	'col',
-	#'fastfetch'
+	'fastfetch'
 )
 
 # TODO: get these 3P packages
