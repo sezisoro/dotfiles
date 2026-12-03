@@ -35,14 +35,30 @@ set convert-meta Off
 set output-meta On
 
 # none, visible or audible
-set bell-style none
+set bell-style visible
 
-"\eOd": backward-word
-"\eOc": forward-word
+# All of the following map the escape sequence of the
+# value contained inside the 1st argument to the
+# readline specific functions
+
 "\e[1~": beginning-of-line
 "\e[4~": end-of-line
 "\e[5~": beginning-of-history
 "\e[6~": end-of-history
+"\e[7~": beginning-of-line
 "\e[3~": delete-char
 "\e[2~": quoted-insert
+"\e[5C": forward-word
+"\e[5D": backward-word
+"\e\e[C": forward-word
+"\e\e[D": backward-word
+"\e[1;5C": forward-word
+"\e[1;5D": backward-word
 
+# TODO: reevaluate usefulness
+"\eOd": backward-word
+"\eOc": forward-word
+"\eOH": beginning-of-line
+"\eOF": end-of-line
+"\C-p":history-search-backward
+"\C-n":history-search-forward
