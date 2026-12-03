@@ -1,0 +1,60 @@
+## name: Vampire
+## source: yours truly
+
+#: The foreground and background colors.
+foreground					#9B223B
+background					#1A1A2E
+
+#: The foreground and background colors for text selected with the
+#: mouse. Setting both of these to none will cause a "reverse video"
+#: effect for selections, where the selection will be the cell text
+#: color and the text will become the cell background color. Setting
+#: only selection_foreground to none will cause the foreground color
+#: to be used unchanged. Note that these colors can be overridden by
+#: the program running in the terminal.
+selection_foreground		#F0E3C7
+selection_background		#9B223B
+
+cursor						#6C5B7F
+cursor_text_color			#B1A7A1
+active_tab_foreground		#F0E3C7
+active_tab_background		#9B223B
+inactive_tab_foreground		#9B223B
+inactive_tab_background		#1A1A2E
+
+#: The 256 terminal colors. There are 8 basic colors, each color has a
+#: dull and bright version, for the first 16 colors. You can set the
+#: remaining 240 colors as color16 to color255.
+
+# black
+color0		#1A1A1A
+color8		#1A1A2E
+
+# red
+color1		#9B223B
+color9		#ff979f
+
+# green
+color2		#4E8B31
+color10		#DAF7A6
+
+# yellow
+color3		#edc85e
+color11		#FFD700
+
+# blue
+color4		#101D4B
+color12		#1A2A6D
+
+# magenta
+color5		#4A004D
+color13		#6C5B7F
+
+# cyan
+color6		#1A3E54
+color14		#4B8DA8
+
+# white
+color7		#F5F5F5
+color15		#F0E3C7
+

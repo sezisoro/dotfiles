@@ -1,0 +1,17 @@
+[user]
+	name = sez
+	email = sezisoro@gmail.com
+
+[color]
+	branch = auto
+	diff = auto
+	interactive = auto
+	status = auto
+	grep = auto
+
+[alias]
+	co = checkout
+	br = branch
+	ci = commit
+	st = status
+	lol = log --graph --oneline --decorate --color --all

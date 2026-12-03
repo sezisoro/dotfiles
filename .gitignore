@@ -5,6 +5,10 @@
 # *.[oa]
 # *~
 
+.recycle
+*/.recycle
+.DS_ignore
+*/.DS_Store
 i3/i3blocks-contrib
 i3/i3blocks-contrib/*
 nvim/plugged
@@ -12,7 +16,5 @@ nvim/plugged/*
 nvim/autoload
 nvim/autoload/*
 nvim/.netrwhist
-zsh/.zcomp*
-zsh/.p10k.zsh
-zsh/custom/plugins
-zsh/custom/work.zsh-theme
+nvim/lazy-lock.json
+nvim/lazyvim.json

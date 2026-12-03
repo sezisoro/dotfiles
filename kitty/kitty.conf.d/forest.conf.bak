@@ -1,0 +1,60 @@
+## name: Forest
+## source: https://github.com/mbadolato/forest.nvim
+
+#: The foreground and background colors.
+foreground					#e19951
+background					#0b0e0e
+
+#: The foreground and background colors for text selected with the
+#: mouse. Setting both of these to none will cause a "reverse video"
+#: effect for selections, where the selection will be the cell text
+#: color and the text will become the cell background color. Setting
+#: only selection_foreground to none will cause the foreground color
+#: to be used unchanged. Note that these colors can be overridden by
+#: the program running in the terminal.
+selection_foreground		#f6efff
+selection_background		#b3abbf
+
+cursor						#192326
+cursor_text_color			#0b0e0e
+active_tab_foreground		#180a2b
+active_tab_background		#192326
+inactive_tab_foreground		#e19951
+inactive_tab_background		#738c8c
+
+#: The 256 terminal colors. There are 8 basic colors, each color has a
+#: dull and bright version, for the first 16 colors. You can set the
+#: remaining 240 colors as color16 to color255.
+
+# black
+color0		#738c8c
+color8		#0b0e0e
+
+# red
+color1		#ff944d
+color9		#fb4b4b
+
+# green
+color2		#93ff28
+color10		#30905e
+
+# yellow
+color3		#dd501a
+color11		#ffff45
+
+# blue
+color4		#8bbdf0
+color12		#99c5f2
+
+# magenta
+color5		#f2f230
+color13		#ff3022
+
+# cyan
+color6		#208000
+color14		#88ff33
+
+# white
+color7		#f5edff
+color15		#f6efff
+
